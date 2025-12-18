@@ -1,0 +1,55 @@
+body {
+    background-color: #f3e8ff; /* lila claro */
+    font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+h3 {
+    text-align: center;
+    color: #7c3aed; /* lila */
+}
+
+.panel {
+    width: 360px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px dashed #a78bfa;
+}
+
+input, select {
+    width: 100%;
+    margin-top: 8px;
+    padding: 6px;
+    font-family: inherit;
+    border: 1px solid #c4b5fd;
+}
+
+button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 8px;
+    background-color: #8b5cf6;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #7c3aed;
+}
+
+#info {
+    margin-top: 15px;
+    background-color: #ede9fe;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.icono {
+    width: 45px;
+    display: block;
+    margin: auto;
+}
